@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./script.js" defer></script>
+    <title>Home</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <h1 class="logo">LOGO</h1>
+        <button id="signupBtn">Sign Up</button>
+      </div>
+    </header>
+
+    <div class="form-container" id="formContainer">
+      <div class="form-content">
+        <span class="close" id="closeBtn">&#215;</span>
+        <h2>Sign Up</h2>
+        <form id="signupForm">
+          <input type="text" id="firstName" placeholder="First Name"/>
+          <input type="text" id="lastName" placeholder="Last Name"/>
+          <input type="email" id="email" placeholder="Email"/>
+          <input type="number" id="age" placeholder="Age"/>
+          <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            required
+          />
+          <button type="submit" id="submitBtn">Submit</button>
+        </form>
+        <p id="errorMsg" class="error"></p>
+      </div>
+    </div>
+
+    <div class="carousel">
+      <div class="slides" id="slides">
+        <img src="./images/photo1.jpg" alt="img"  class="slide active" />
+        <img src="./images/photo2.jpg" alt="img" class="slide" />
+        <img src="./images/photo3.jpg" alt="img" class="slide" />
+        <img src="./images/photo4.jpg" alt="img" class="slide" />
+        <img src="./images/photo5.jpg" alt="img" class="slide" />
+      </div>
+      <button class="prev" id="prev">&#10094;</button>
+      <button class="next" id="next">&#10095;</button>
+    </div>
+  </body>
+</html>

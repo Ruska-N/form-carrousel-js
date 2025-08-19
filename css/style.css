@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+}
+
+/* header styles */
+.header {
+  background: gray;
+  color: #fff;
+  padding: 15px 0;
+}
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  margin: 0;
+}
+
+header button {
+  background: #0d0dc7;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* form styles */
+.form-container {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+.form-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  position: relative;
+}
+.form-content input {
+  width: 93%;
+  margin: 10px 0px;
+  padding: 10px;
+}
+.form-content button {
+  width: 100%;
+  padding: 10px;
+  background: #28a745;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+}
+.error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Carousel */
+.carousel {
+  position: relative;
+  width: 1000px;
+  margin: 30px auto;
+  overflow: hidden;
+}
+.slides {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+}
+.slide {
+  width: 100%;
+  display: none;
+}
+.active {
+    display: block;
+}
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
